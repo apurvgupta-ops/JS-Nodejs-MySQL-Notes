@@ -55,6 +55,141 @@ class Solution {
     }
 
     // ?Inverted Right angled triangle with incremental counting
+    public void InvertedRightAngledIncrementalTriangle(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 1; j <= n - i; j++) {
+                System.out.print(j);
+            }
+            System.out.println();
+        }
+    }
+
+    // ?Triangle
+    public void triangle(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int k = 0; k < n - i; k++) {
+                System.out.print(" ");
+            }
+            for (int j = 0; j < i * 2 - 1; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+
+    // ?Inverted Triangle
+    public void invertedTriangle(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int k = 0; k < i; k++) {
+                System.out.print(" ");
+            }
+            for (int j = 0; j < (2 * n) - (i * 2 + 1); j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+
+    // ?Diamond
+    public void diamond(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int k = 0; k < n - i; k++) {
+                System.out.print(" ");
+            }
+            for (int j = 0; j < i * 2 - 1; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+
+        for (int i = 0; i < n; i++) {
+            for (int k = 0; k < i; k++) {
+                System.out.print(" ");
+            }
+            for (int j = 0; j < (2 * n) - (i * 2 + 1); j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+
+    // ?Side Triangle
+    public void sideTriangle(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+
+        }
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n - i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+
+        }
+    }
+
+    // ?O1Triangle
+    public void zeroOneTriangle(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < i; j++) {
+                System.out.print((i + j) % 2);
+            }
+            System.out.println();
+        }
+    }
+
+    // ?2 Triangle one is inverted and with counting
+    public void rightPlusInvertedTriangle(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(j);
+            }
+            for (int k = 0; k < 2 * (n - i); k++) {
+                System.out.print(" ");
+            }
+            for (int j = i; j > 0; j--) {
+                System.out.print(j);
+            }
+            System.out.println();
+
+        }
+    }
+
+    // ?Right Angled Counting
+    public void rightAngledCounting(int n) {
+        int num = 0;
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < i; j++) {
+                System.out.print(num);
+                num++;
+            }
+            System.out.println();
+
+        }
+    }
+
+    // ?Right Triangle Albhabet
+    public void rightTriangleAlbhabet(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < i; j++) {
+                System.out.print((char) ('A' + j) + " ");
+            }
+            System.out.println();
+        }
+    }
+
+    // ?inverted Right Triangle Albhabet
+    public void InvertedRightTriangleAlbhabet(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n - i; j++) {
+                System.out.print((char) ('A' + j) + " ");
+            }
+            System.out.println();
+        }
+    }
 }
 
 public class revision {
@@ -77,9 +212,40 @@ public class revision {
 
         System.out.println("\nInverted Right Angled Triangle");
         solver.InvertedRightAngledTriangle(n);
+
+        System.out.println("\nInverted Right Angled Triangle with incremental counting");
+        solver.InvertedRightAngledIncrementalTriangle(n);
+
+        System.out.println("\nTriangle");
+        solver.triangle(n);
+
+        System.out.println("\nInverted Triangle");
+        solver.invertedTriangle(n);
+
+        System.out.println("\nDiamond");
+        solver.diamond(n);
+
+        System.out.println("\nSide Triangle");
+        solver.sideTriangle(n);
+
+        System.out.println("\nZero One Triangle");
+        solver.zeroOneTriangle(n);
+
+        System.out.println("\nTriangle one is inverted and with counting");
+        solver.rightPlusInvertedTriangle(n);
+
+        System.out.println("\nRight Angled Counting");
+        solver.rightAngledCounting(n);
+
+        System.out.println("\nRight Triangle Albhabet");
+        solver.rightTriangleAlbhabet(n);
+
+        System.out.println("\nInverted Right Triangle Albhabet");
+        solver.InvertedRightTriangleAlbhabet(n);
+
     }
 
     public static void main1(String[] args) {
-
     }
+
 }
