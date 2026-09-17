@@ -190,6 +190,76 @@ class Solution {
             System.out.println();
         }
     }
+
+    // ?inverted Right Triangle Same Albhabet
+    public void InvertedRightTriangleSameAlbhabet(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j <= i; j++) {
+                System.out.print((char) ('A' + i) + " ");
+            }
+            System.out.println();
+        }
+    }
+
+    // ?Triangle with Alphabet
+    public void triangleWithAlphabet(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int k = 0; k < n - i; k++) {
+                System.out.print(" ");
+            }
+            for (int j = 0; j < i; j++) {
+                System.out.print((char) ('A' + j));
+                // System.out.print("*");
+            }
+            for (int j = i - 1; j > 0; j--) {
+                System.out.print((char) ('A' + j - 1));
+            }
+
+            System.out.println();
+        }
+    }
+
+    // ?Inverted Reverse Alphabet
+    public void reverseAlphabet(int n) {
+        for (int i = 0; i <= n; i++) {
+            for (int j = 0; j < i; j++) {
+                System.out.print((char) ('A' + (n - i) + j));
+            }
+            System.out.println();
+        }
+    }
+
+    // ?Hollow Diamond
+    public void hollowDiamond(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n - i; j++) {
+                System.out.print("*");
+            }
+
+            // space
+            for (int k = 0; k < (i * 2) + 1; k++) {
+                System.out.print(" ");
+            }
+            for (int j = 0; j < n - i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j <= i; j++) {
+                System.out.print("*");
+            }
+            // space
+            for (int k = 0; k < 2 * n - (i * 2 + 1); k++) {
+                System.out.print(" ");
+            }
+            for (int j = 0; j <= i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
 }
 
 public class revision {
@@ -242,6 +312,17 @@ public class revision {
 
         System.out.println("\nInverted Right Triangle Albhabet");
         solver.InvertedRightTriangleAlbhabet(n);
+
+        System.out.println("\nInverted Right Triangle Same Albhabet");
+        solver.InvertedRightTriangleSameAlbhabet(n);
+
+        System.out.println("\nTriangle with Alphabet");
+        solver.triangleWithAlphabet(n);
+
+        System.out.println("\nInverted Reverse Alphabet");
+        solver.reverseAlphabet(n);
+        System.out.println("\nHollow Diamond");
+        solver.hollowDiamond(n);
 
     }
 
