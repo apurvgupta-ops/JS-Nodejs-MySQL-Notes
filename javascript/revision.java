@@ -260,6 +260,63 @@ class Solution {
             System.out.println();
         }
     }
+
+    // ?Butterfly Pattern
+    public void butterflyPattern(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < i; j++) {
+                System.out.print("*");
+            }
+            // space
+            for (int k = 0; k < 2 * n - (i * 2); k++) {
+                System.out.print(" ");
+            }
+            for (int j = 0; j < i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n - i; j++) {
+                System.out.print("*");
+            }
+            // space
+            for (int k = 0; k < (i * 2); k++) {
+                System.out.print(" ");
+            }
+            for (int j = 0; j < n - i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+
+        }
+    }
+
+    // ?Hollow Rectangle
+    public void hollowRectangle(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n; j++) {
+                if (i == 0 || i == n - 1 || j == 0 || j == n - 1) {
+                    System.out.print("*");
+                } else {
+                    System.out.print(" ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+    // ?square pattern with incremental counting
+    public void squareIncrementalCounting(int n) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < (n * 2) - 1; j++) {
+                System.out.print();
+            }
+            System.out.println();
+        }
+    }
+
 }
 
 public class revision {
@@ -321,9 +378,21 @@ public class revision {
 
         System.out.println("\nInverted Reverse Alphabet");
         solver.reverseAlphabet(n);
+
         System.out.println("\nHollow Diamond");
         solver.hollowDiamond(n);
 
+        System.out.println("\nButterfly pattern");
+        solver.butterflyPattern(n);
+
+        System.out.println("\nHollow rectangle pattern");
+        solver.hollowRectangle(n);
+
+        System.out.println("\nHollow rectangle pattern");
+        solver.hollowRectangle(n);
+
+        System.out.println("\nSquare pattern with incremental counting");
+        solver.squareIncrementalCounting(n);
     }
 
     public static void main1(String[] args) {
